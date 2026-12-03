@@ -416728,24 +416728,24 @@
   ],
   "metadata": {
     "version": "1.0.0",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-03",
     "description": "Star Wars: Unlimited card database fetched from swuapi.com API",
     "totalCards": 9690,
     "sets": [
       {
         "code": "SOR",
         "name": "Spark of Rebellion",
-        "cardCount": 981
+        "cardCount": 990
       },
       {
         "code": "SHD",
         "name": "Shadows of the Galaxy",
-        "cardCount": 998
+        "cardCount": 1007
       },
       {
         "code": "TWI",
         "name": "Twilight of the Republic",
-        "cardCount": 998
+        "cardCount": 1006
       },
       {
         "code": "JTL",
@@ -416788,7 +416788,7 @@
         "cardCount": 568
       }
     ],
-    "fixesApplied": 5,
+    "fixesApplied": 6,
     "ashPlaceholderCatalog": {
       "version": "2026-05-20-sec-shaped-law-multicolor-v2",
       "expectedNormalSlots": 264,
@@ -416805,8 +416805,8 @@
       "spoiledNormalCount": 264,
       "status": "valid",
       "contradictions": [],
-      "generatedAt": "2026-12-02T08:29:18.961Z"
+      "generatedAt": "2026-12-03T07:30:52.635Z"
     },
-    "lastProcessed": "2026-12-02"
+    "lastProcessed": "2026-12-03"
   }
 }
