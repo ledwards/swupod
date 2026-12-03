@@ -416735,17 +416735,17 @@
       {
         "code": "SOR",
         "name": "Spark of Rebellion",
-        "cardCount": 990
+        "cardCount": 981
       },
       {
         "code": "SHD",
         "name": "Shadows of the Galaxy",
-        "cardCount": 1007
+        "cardCount": 998
       },
       {
         "code": "TWI",
         "name": "Twilight of the Republic",
-        "cardCount": 1006
+        "cardCount": 998
       },
       {
         "code": "JTL",
@@ -416788,7 +416788,7 @@
         "cardCount": 568
       }
     ],
-    "fixesApplied": 6,
+    "fixesApplied": 5,
     "ashPlaceholderCatalog": {
       "version": "2026-05-20-sec-shaped-law-multicolor-v2",
       "expectedNormalSlots": 264,
@@ -416805,7 +416805,7 @@
       "spoiledNormalCount": 264,
       "status": "valid",
       "contradictions": [],
-      "generatedAt": "2026-12-03T07:30:52.635Z"
+      "generatedAt": "2026-12-03T08:30:31.768Z"
     },
     "lastProcessed": "2026-12-03"
   }
