@@ -420488,13 +420488,57 @@
       "prestigeTier": null,
       "imageUrl": "https://cdn.starwarsunlimited.com//card_IC_27320558_EN_You_re_My_Only_Hope_b3ff920178.png",
       "backImageUrl": null
+    },
+    {
+      "id": "01a285bb-cac2-7351-8f15-e3f7eced06e1",
+      "cardId": "IC27-576",
+      "name": "Cassian Andor",
+      "subtitle": "Blending In",
+      "set": "IC27",
+      "number": "576",
+      "rarity": "Uncommon",
+      "type": "Unit",
+      "aspects": [
+        "Aggression",
+        "Heroism"
+      ],
+      "traits": [
+        "Rebel"
+      ],
+      "arenas": [
+        "Ground"
+      ],
+      "cost": 2,
+      "power": 4,
+      "hp": 2,
+      "frontText": "Hidden (This unit can't be attacked if he was played this phase.)",
+      "backText": null,
+      "epicAction": null,
+      "keywords": [
+        "Hidden"
+      ],
+      "artist": "Aitor Prieto",
+      "unique": true,
+      "doubleSided": false,
+      "variantType": "Foil Prestige",
+      "marketPrice": null,
+      "lowPrice": null,
+      "isLeader": false,
+      "isBase": false,
+      "isFoil": true,
+      "isHyperspace": false,
+      "isShowcase": false,
+      "isPrestige": true,
+      "prestigeTier": "tier2",
+      "imageUrl": "https://cdn.svc.asmodee.net/production-payload-swu/card_medias/0567_SWHA_URHUQ_Cassian%20Andor_EN.png",
+      "backImageUrl": null
     }
   ],
   "metadata": {
     "version": "1.0.0",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-17",
     "description": "Star Wars: Unlimited card database fetched from swuapi.com API",
-    "totalCards": 9830,
+    "totalCards": 9831,
     "sets": [
       {
         "code": "SOR",
@@ -420544,7 +420588,7 @@
       {
         "code": "IC27",
         "name": "Icons 2027 Edition",
-        "cardCount": 568
+        "cardCount": 569
       }
     ]
   }
