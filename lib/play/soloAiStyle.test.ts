@@ -15,7 +15,7 @@ function fixture({started=false,owned=true,aiPolicy='swu-ts3-b-v16'}={}) {
 test('selecting a thinking level preserves the frozen decks and changes only the saved policy',async()=>{
  const f=fixture(); await setSoloAiStyleInTransaction(f.tx,'run','owner','ultrathink')
  const params=f.writes[0]![1] as string[]
- assert.deepEqual(JSON.parse(params[1]!),{...f.prepared,aiPolicy:'swu-ts3-b-v16-ultrathink'})
+ assert.deepEqual(JSON.parse(params[1]!),{...f.prepared,aiPolicy:'swu-corpus-swoolab-r1-v5-ultrathink'})
 })
 test('level selection rejects another owner, started games and unknown levels',async()=>{
  await assert.rejects(setSoloAiStyleInTransaction(fixture({owned:false}).tx,'run','owner','thinking'),{code:'run_not_found'})
@@ -34,7 +34,7 @@ test('retrying the saved level is idempotent even after the game starts',async()
 test('the three levels are one model at three budgets, in order', () => {
  assert.deepEqual(AI_STYLES, ['normal','thinking','ultrathink'])
  assert.deepEqual(AI_STYLE_LABELS, {normal:'Normal', thinking:'Thinking', ultrathink:'Ultra-think'})
- assert.deepEqual(AI_STYLE_POLICIES, {normal:'swu-ts3-b-v16-normal', thinking:'swu-ts3-b-v16-thinking', ultrathink:'swu-ts3-b-v16-ultrathink'})
+ assert.deepEqual(AI_STYLE_POLICIES, {normal:'swu-corpus-swoolab-r1-v5-normal', thinking:'swu-corpus-swoolab-r1-v5-thinking', ultrathink:'swu-corpus-swoolab-r1-v5-ultrathink'})
  for (const style of AI_STYLES) {
   assert.equal(parseAiStyle(style), style)
   assert.equal(styleForPolicy(AI_STYLE_POLICIES[style]), style)
@@ -48,5 +48,5 @@ test('saved policies from before thinking levels read as Normal', () => {
 
 test('retired style names from cached clients select Normal', () => {
  for (const value of [undefined, 'balanced', 'aggro', 'control'])
-  assert.equal(AI_STYLE_POLICIES[parseAiStyle(value)], 'swu-ts3-b-v16-normal')
+  assert.equal(AI_STYLE_POLICIES[parseAiStyle(value)], 'swu-corpus-swoolab-r1-v5-normal')
 })

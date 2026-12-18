@@ -1,5 +1,9 @@
 # Release Notes
 
+## 12.17.2026
+
+- **Updated AI practice opponent.** New games use the latest Baize model across Normal, Thinking and Ultra-think. Games already started retain their saved opponent.
+
 ## 11.24.2026
 
 - **Choose how long the AI thinks.** A single practice game against the AI has three settings: Normal, Thinking and Ultra-think. Each one lets the AI explore more lines of play before it moves, so the higher settings take longer per move.
